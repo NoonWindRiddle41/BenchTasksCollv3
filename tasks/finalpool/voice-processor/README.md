@@ -1,0 +1,1 @@
+# voice-processor - implemented task (implementor: lv). Collected into tasks/finalpool from Notion Task Tracker status 'implemented'.

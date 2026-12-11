@@ -1,0 +1,1 @@
+# coupon-manager - implemented task (implementor: fan-dev). Collected into tasks/finalpool from Notion Task Tracker status 'implemented'.

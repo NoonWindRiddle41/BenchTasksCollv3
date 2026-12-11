@@ -1,0 +1,1 @@
+# video-trimmer - implemented task (implementor: haoze). Collected into tasks/finalpool from Notion Task Tracker status 'implemented'.

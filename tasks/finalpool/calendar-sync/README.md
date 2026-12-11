@@ -1,0 +1,1 @@
+# calendar-sync - implemented task (implementor: junteng_dev). Collected into tasks/finalpool from Notion Task Tracker status 'implemented'.

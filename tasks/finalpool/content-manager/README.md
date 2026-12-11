@@ -1,0 +1,1 @@
+# content-manager - implemented task (implementor: yuxuan-dev). Collected into tasks/finalpool from Notion Task Tracker status 'implemented'.

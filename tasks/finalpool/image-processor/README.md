@@ -1,0 +1,1 @@
+# image-processor - implemented task (implementor: wenshuo-dev). Collected into tasks/finalpool from Notion Task Tracker status 'implemented'.
