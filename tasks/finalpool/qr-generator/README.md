@@ -1,0 +1,1 @@
+# qr-generator - implemented task (implementor: junxian_dev). Collected into tasks/finalpool from Notion Task Tracker status 'implemented'.
